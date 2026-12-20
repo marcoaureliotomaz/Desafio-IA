@@ -96,3 +96,17 @@ As principais vantagens de usar LLMs incluem:
 1. **Eficiência**: LLMs são eficientes em processamento de grandes volumes de dados e informações.
 2. **Flexibilidade**: São capazes de interpretar e produzir texto, voz e/ou imagens de maneira adaptável.
 3. **Simplicidade**: Os modelos de LLMs são fácil de
+
+Capturas dos testes:
+
+Parametros 1: ![Parametros 1](Parametros1.png)
+
+Prompt 1: ![Prompt 1](Prompt1.png)
+
+Parametros 2: ![Parametros 2](Parametros2.png)
+
+Prompt 2: ![Prompt 2](Prompt2.png)
+
+Parametros 3: ![Parametros 3](Parametros3.png)
+
+Prompt 3: ![Prompt 3](Prompt3.png)

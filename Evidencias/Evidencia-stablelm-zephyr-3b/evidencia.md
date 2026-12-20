@@ -1,4 +1,4 @@
-![alt text](image.png)Parametros 1
+Parametros 1
 ---------------------------------------
     tokens = model.generate(
         **inputs,
@@ -150,5 +150,28 @@ Exemplos de conhecimentos que podem ser incluindo nesse título são:
 3. Estratégias estratégicas: habilidades em construir e implementar estratégias para melhoria da organização ou força.
 4. Teoria da decisão: habilidades em analisar problemas complexos e tomar decisões bem fundamentadas.
 
-Essas habilidades são importantes no contexto da inteligência artificial, pois os líderes que possuem um LLM podem coordenar e guiar o uso de tecnologias de inteligência artificial em suas forças para impulsionar objetivos de negócios, melhorar processos e gerar valor.<|endoftext|>![alt text](image.png)    
+Essas habilidades são importantes no contexto da inteligência artificial, pois os líderes que possuem um LLM podem coordenar e guiar o uso de tecnologias de inteligência artificial em suas forças para impulsionar objetivos de negócios, melhorar processos e gerar valor.<|endoftext|>
 
+
+
+Capturas dos testes:
+
+Parametros 1: ![Parametros 1](Parametros1.png)
+
+Prompt 1: ![Prompt 1](Prompt1.png)
+
+Parametros 2: ![Parametros 2](Parametros2.png)
+
+Prompt 2: ![Prompt 2](Prompt2.png)
+
+Parametros 3: ![Parametros 3](Parametros3.png)
+
+Prompt 3: ![Prompt 3](Prompt3.png)
+
+Parametros 4: ![Parametros 4](Parametros4.png)
+
+Prompt 4: ![Prompt 4](Prompt4.png)
+
+Parametros 5: ![Parametros 5](Parametros5.png)
+
+Prompt 5: ![Prompt 5](Prompt5.png)
