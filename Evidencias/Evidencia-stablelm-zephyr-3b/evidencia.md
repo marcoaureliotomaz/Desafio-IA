@@ -1,16 +1,23 @@
-Parametros 1
----------------------------------------
+# Evidências dos testes com Zephyr 3B
+
+Registro das configurações, entradas e saídas observadas no Google Colab. O conteúdo dos testes foi preservado; apenas a apresentação foi organizada por tentativa.
+
+## Teste 1
+
+### Parâmetros de geração
+
+```python
     tokens = model.generate(
         **inputs,
         max_new_tokens=500, # Controla o tamanho das respostas
         temperature=1,      # Controla a criatividade das respostas
         do_sample=False     # Escolhe a resposta mais provável
     )
+```
 
+### Entrada e saída registradas
 
----------------------------------------
-Prompt 1
-
+```text
 user_input = O que é um LLM ?
 
 system_prompt = ""
@@ -20,24 +27,26 @@ O que é um LLM ?
 :<|endoftext|>
 <|assistant|>
 Um LLM, abreviatura de "Master of Laws" em inglês, é um título acadêmico que é dado para pessoas que completaram uma forma de estudos de graduação em direito em uma instituição de ensino superior. Aprovada pela sua excelência em estudos de direito, as pessoas com um LLM podem escolher entre diversas opções de carreiras profissional, incluindo professores universitários, advogados, juristas e funcionários do governo. Além disso, o LLM pode ser útil para profissionais de outras áreas que precisam compreender de maneira mais profunda o direito, como em negócios ou em investigações legais.<|endoftext|>
+```
 
+Capturas: [parâmetros](Parametros1.png) | [resposta na interface](Prompt1.png)
 
+## Teste 2
 
+### Parâmetros de geração
 
-
-Parametros 2
----------------------------------------
+```python
     tokens = model.generate(
         **inputs,
         max_new_tokens=500, # Controla o tamanho das respostas
         temperature=1,      # Controla a criatividade das respostas
         do_sample=False     # Escolhe a resposta mais provável
     )
+```
 
+### Entrada e saída registradas
 
----------------------------------------
-Prompt 2
-
+```text
 user_input = O que é um LLM ?
 
 system_prompt = "You are an expert analyst and provide detailed insights"
@@ -54,24 +63,26 @@ Isso inclui estudos de gramática, estrutura, linguagem natural, análise de tex
 Alguns programas de LLM também incluem cursos de linguagem natural, comunicação, comunicação digital, comunicação interacional e comunicação organizacional. Os alunos de LLM geralmente aprendem a analisar e desenhar textos, desenvolver habilidades de comunicação eficazes e melhorar a compreensão de linguagem em geral.
 
 O LLM é útil para aqueles que desejam seguir carreiras em áreas relacionadas à comunicação, como ensino, comunicação organizacional, comunicação digital, comunicação interacional e comunicação pública. Além disso, é uma opção interessante para aqueles que desejam adquirir uma compreensão mais profunda da linguagem e do mundo das comunicações.<|endoftext|>
+```
 
+Capturas: [parâmetros](Parametros2.png) | [resposta na interface](Prompt2.png)
 
+## Teste 3
 
+### Parâmetros de geração
 
-Parametros 3
----------------------------------------
-
+```python
     tokens = model.generate(
         **inputs,
         max_new_tokens=500, # Controla o tamanho das respostas
         temperature=0,      # Controla a criatividade das respostas
         do_sample=False     # Escolhe a resposta mais provável
     )
+```
 
+### Entrada e saída registradas
 
----------------------------------------
-Prompt 3
-
+```text
 user_input = O que é um LLM ?
 
 system_prompt = "You are an expert analyst and provide detailed insights"
@@ -87,24 +98,26 @@ Isso inclui estudos de linguagens naturais, como o inglês, o português e o esp
 O LLM é um título que é especialmente relevante para professores, pesquisadores e profissionais da comunicação que desejam adquirir conhecimentos adicionais em linguagem e aplicá-los em seus campos de atividade. Além disso, é uma opção interessante para estudantes que desejam adquirir uma formação acadêmica em linguística, mas que não desejam seguir um curso de graduação completo.
 
 Em resumo, um LLM é um título acadêmico que se concentra em estudos avançados de linguagem e seus aspectos aplicados, com base em uma formação de graduação específica em linguística, gramática e análise de textos.<|endoftext|>
+```
 
+Capturas: [parâmetros](Parametros3.png) | [resposta na interface](Prompt3.png)
 
+## Teste 4
 
+### Parâmetros de geração
 
-Parametros 4
----------------------------------------
-
+```python
     tokens = model.generate(
         **inputs,
         max_new_tokens=100, # Controla o tamanho das respostas
         temperature=0,      # Controla a criatividade das respostas
         do_sample=False     # Escolhe a resposta mais provável
     )
+```
 
+### Entrada e saída registradas
 
----------------------------------------
-Prompt 4
-
+```text
 user_input = O que é um LLM ?
 
 system_prompt = "You are an expert analyst and provide detailed insights"
@@ -114,23 +127,26 @@ O que é um LLM ?
 You are an expert analyst and provide detailed insights:<|endoftext|>
 <|assistant|>
 Um LLM, ou leandro Leonardi Moinet, é um programa de análise de desempenho e modelagamento de tecnologias de alto desempenho, desenvolvido pela equipe de desenvolvimento da Google. Você pode usá-lo para analisar o desempenho de tecnologias em diferentes ambientes de usuário, compará-las e ter dados
+```
 
+Capturas: [parâmetros](Parametros4.png) | [resposta na interface](Prompt4.png)
 
+## Teste 5
 
-Parametros 5
----------------------------------------
+### Parâmetros de geração
 
+```python
     tokens = model.generate(
         **inputs,
         max_new_tokens=500, # Controla o tamanho das respostas
         temperature=0.9,      # Controla a criatividade das respostas
         do_sample=True     # Escolhe a resposta mais provável
     )
+```
 
+### Entrada e saída registradas
 
----------------------------------------
-Prompt 5
-
+```text
 user_input = Dentro do contexto de Inteligencia Articifical, o que é um LLM ?
 
 system_prompt = "You are an expert analyst and provide detailed insights"
@@ -151,27 +167,6 @@ Exemplos de conhecimentos que podem ser incluindo nesse título são:
 4. Teoria da decisão: habilidades em analisar problemas complexos e tomar decisões bem fundamentadas.
 
 Essas habilidades são importantes no contexto da inteligência artificial, pois os líderes que possuem um LLM podem coordenar e guiar o uso de tecnologias de inteligência artificial em suas forças para impulsionar objetivos de negócios, melhorar processos e gerar valor.<|endoftext|>
+```
 
-
-
-Capturas dos testes:
-
-Parametros 1: ![Parametros 1](Parametros1.png)
-
-Prompt 1: ![Prompt 1](Prompt1.png)
-
-Parametros 2: ![Parametros 2](Parametros2.png)
-
-Prompt 2: ![Prompt 2](Prompt2.png)
-
-Parametros 3: ![Parametros 3](Parametros3.png)
-
-Prompt 3: ![Prompt 3](Prompt3.png)
-
-Parametros 4: ![Parametros 4](Parametros4.png)
-
-Prompt 4: ![Prompt 4](Prompt4.png)
-
-Parametros 5: ![Parametros 5](Parametros5.png)
-
-Prompt 5: ![Prompt 5](Prompt5.png)
+Capturas: [parâmetros](Parametros5.png) | [resposta na interface](Prompt5.png)
